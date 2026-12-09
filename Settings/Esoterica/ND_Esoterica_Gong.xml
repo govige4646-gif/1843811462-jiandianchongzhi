@@ -1,0 +1,248 @@
+﻿<Esotericas><List>
+	<Esoterica Name="GongND_1"><!--1-->
+		<DisplayName>先天金灵躯</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>15</Difficulty>
+		<Desc>以先天庚辛金元洗炼身躯，有种种不可思议之妙用。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>Jin</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提升心境.心情.寿元\n提高灵气亲和\n提升疼痛忍耐\n提升修炼速度[/color][/size]</EffectDesc>
+		<Modifier>GongND_1</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongND_2"><!--2-->
+		<DisplayName>天剑式：一</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Jin</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]\n全面提升法宝威力[/color][/size]</EffectDesc>
+		<Modifier>GongND_2</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongND_3"><!--3-->
+		<DisplayName>餐霞食气</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>15</Difficulty>
+		<Desc>先天之躯已成，无需饮水进食，精力充沛，神思敏捷</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Jin</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]不会饥饿口渴，精力充沛\n大幅提高学习效率[/color][/size]</EffectDesc>
+		<Modifier>GongND_3</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongND_4"><!--4-->
+		<DisplayName>地剑式：一</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Jin</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高法宝灵气回复\n提高灵气飞行速度[/color][/size]</EffectDesc>
+		<Modifier>GongND_4</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongND_5"><!--5-->
+		<DisplayName>金灵不灭体</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>与金行大道相合，大幅提升身体素质与极端耐受性</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Jin</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高温度耐受性\n大幅提高身体恢复速度[/color][/size]</EffectDesc>
+		<Modifier>GongND_5</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongND_6"><!--6-->
+		<DisplayName>天遁剑法：急式</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Jin</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]\n减少法宝攻击间隔[/color][/size]</EffectDesc>
+		<Modifier>GongND_6</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongND_7"><!--7-->
+		<DisplayName>天剑式：二</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Jin</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高法宝威力与击退能力[/color][/size]</EffectDesc>
+		<Modifier>GongND_7</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongND_8"><!--8-->
+		<DisplayName>洞虚瞳</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>观虚之瞳，洞天彻地。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Jin</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]感知范围大幅提升\n基础闪避大幅提升\n领悟悟性倍率大幅提升\n基础命中大幅提升[/color][/size]</EffectDesc>
+		<Modifier>GongND_8</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongND_9"><!--9-->
+		<DisplayName>地剑式：二</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Jin</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高法宝灵气与转向速度[/color][/size]</EffectDesc>
+		<Modifier>GongND_9</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongND_10"><!--10-->
+		<DisplayName>先天庚辛罡气</DisplayName>
+		<Icon>res/Sprs/ui/icon_huti</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>先天庚辛金精化入护体罡气之中，无物能破。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Jin</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高护盾\n提高护盾属性抗性[/color][/size]</EffectDesc>
+		<Modifier>GongND_10</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongND_11"><!--11-->
+		<DisplayName>天遁剑法：绝式</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>Jin</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]减少法宝攻击间隔[/color][/size]</EffectDesc>
+		<Modifier>GongND_11</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongND_12"><!--12-->
+		<DisplayName>天剑式：三</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>Jin</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高法宝威力与击退能力[/color][/size]</EffectDesc>
+		<Modifier>GongND_12</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongND_13"><!--13-->
+		<DisplayName>太乙神数</DisplayName>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>15</Difficulty>
+		<Desc>丹劫之后，天怒平息，以周易演天数，顺应天道，得天之眷顾</Desc>
+		<GLevel>God</GLevel>
+		<Element>Jin</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大量降低天谴\n大量降低道行\n大幅提高修行速度[/color][/size]</EffectDesc>
+		<Modifier>GongND_13</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongND_14"><!--14-->
+		<DisplayName>地剑式：三</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>Jin</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高法宝尾光长度与威力[/color][/size]</EffectDesc>
+		<Modifier>GongND_14</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongND_15"><!--15-->
+		<DisplayName>天地玄罡</DisplayName>
+		<Icon>res/Sprs/ui/icon_huti</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc>护体罡气演化之极致，万劫不磨。</Desc>
+		<GLevel>God</GLevel>
+		<Element>Jin</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅提高护盾\n提高护盾属性抗性[/color][/size]</EffectDesc>
+		<Modifier>GongND_15</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongND_16"><!--16-->
+		<DisplayName>仙道破灭剑</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc>领悟破灭之道，法宝具有不可思议之威能。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>Jin</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅提升法宝攻击力\n巨幅提升法宝击退强度\n巨幅提升法宝击退抗性[/color][/size]</EffectDesc>
+		<Modifier>GongND_16</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongND_17"><!--17-->
+		<DisplayName>仙道蕴灵剑</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc>修行境界抵达真仙之境界，日夜与法宝共鸣，法宝的灵性以达此界之极致。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>Jin</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅提升法宝灵气恢复速度\n巨幅提升法宝灵气总量\n巨幅提升法宝拖尾长度[/color][/size]</EffectDesc>
+		<Modifier>GongND_17</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongND_18"><!--18-->
+		<DisplayName>仙道逍遥剑</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc>“朝游北海暮苍松”，在世真仙逍遥于天下间。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>Jin</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅提高飞剑飞行速度与灵活性\n提高一倍移动速度\n巨幅提高历练速度[/color][/size]</EffectDesc>
+		<Modifier>GongND_18</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongND_19"><!--19-->
+		<DisplayName>庚辛神体</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc>与大道相容，巨幅提升身体极端耐受性</Desc>
+		<GLevel>God2</GLevel>
+		<Element>Jin</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅提高温度耐受性\n巨幅提高身体恢复速度[/color][/size]</EffectDesc>
+		<Modifier>GongND_19</Modifier>	
+	</Esoterica>
+</List></Esotericas>

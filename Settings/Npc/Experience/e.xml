@@ -1,0 +1,12 @@
+﻿<Experiences><List>
+
+	<Experience Name="Experiences2371">
+		<DisplayName>额外的经历</DisplayName>
+		<Desc>获得额外的经历点数</Desc>
+		<Point>-30</Point>
+		<Gongs>
+			<li>Gong_ND</li>
+		</Gongs>		
+	</Experience>
+
+</List></Experiences>

@@ -1,0 +1,259 @@
+﻿<ModifierDefs><List>
+	<Modifier Name="GongND_1" Type="Normal">
+		<DisplayName>GongND_1</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>2,2,2,2,2</BaseFive>
+		<Properties>
+			<li Name="LingAbsorbSpeed" AddP="20"/>
+			<li Name="NpcLingMaxValue" AddV="10000"/>
+			<li Name="BaseEmotionAddV" AddV="500"/>
+			<li Name="MindStateBaseValue" AddV="200"/>
+			<li Name="MaxAge" AddV="250"/>
+			<li Name="PainTolerance" AddP="100"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="1"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="GongND_2" Type="Normal">
+		<DisplayName>GongND_2</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" BAddV="1"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddV="1000"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="GongND_3" Type="Normal">
+		<DisplayName>GongND_3</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="WaterConsumeConstant" AddV="-1"/>
+			<li Name="NutritionConsumeConstant" AddV="-1"/>
+			<li Name="FatigueConsumeConstant" AddP="-1"/>
+			<li Name="InspirationCoefficient" AddP="1"/>
+			<li Name="IntelligenceSkillEXPConstant" AddP="10"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="GongND_4" Type="Normal">
+		<DisplayName>GongND_4</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoFlySpeedAddP" BAddP="1"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" BAddP="1"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="GongND_5" Type="Normal">
+		<DisplayName>GongND_5</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="ComfyTMin" AddV="-100"/>
+			<li Name="ComfyTMax" AddV="400"/>
+			<li Name="ToleranceTMin" AddV="-150"/>
+			<li Name="ToleranceTMax" AddV="500"/>
+			<li Name="RecoveryPower" AddP="10"/>
+			<li Name="MagicDamageRecoveryPowerAddV" AddV="10"/>
+			<li Name="MaxAge" AddV="1000"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="GongND_6" Type="Normal">
+		<DisplayName>GongND_6</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoCoolDownAddP" AddV="-5"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="GongND_7" Type="Normal">
+		<DisplayName>GongND_7</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoRepelDistanceAddV" BAddV="1"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddV="1000"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="GongND_8" Type="Normal">
+		<DisplayName>GongND_8</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="VisionRadius" AddP="1"/>
+			<li Name="NpcFight_BaseHitChance" AddV="0.4"/>
+			<li Name="NpcFight_BaseDodgeChance" AddV="0.15"/>
+			<li Name="InspirationCoefficient" AddP="1"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="GongND_9" Type="Normal">
+		<DisplayName>GongND_9</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoTurnSpeedAddP" BAddP="1"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" BAddP="1"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="GongND_10" Type="Normal">
+		<DisplayName>GongND_10</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="500"/>
+			<li Name="NpcFight_ShieldResistanceToJin" AddV="10"/>
+			<li Name="NpcFight_ShieldResistanceToMu" AddV="50"/>
+			<li Name="NpcFight_ShieldResistanceToShui" AddV="30"/>
+			<li Name="NpcFight_ShieldResistanceToTu" AddV="30"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="GongND_11" Type="Normal">
+		<DisplayName>GongND_11</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoCoolDownAddP" AddV="-10"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="GongND_12" Type="Normal">
+		<DisplayName>GongND_12</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoRepelResistanceAddV" BAddP="1"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddV="1000"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="GongND_13" Type="Normal">
+		<DisplayName>GongND_13</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="GodPenaltyAddV" AddV="-200"/>
+			<li Name="AbilityLvAddV" AddV="-150"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="2"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="GongND_14" Type="Normal">
+		<DisplayName>GongND_14</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoTrailingLengthAddP" BAddP="5"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddV="2000"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="GongND_15" Type="Normal">
+		<DisplayName>GongND_15</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="1000"/>
+			<li Name="NpcFight_ShieldResistanceToJin" AddV="20"/>
+			<li Name="NpcFight_ShieldResistanceToMu" AddV="100"/>
+			<li Name="NpcFight_ShieldResistanceToShui" AddV="60"/>
+			<li Name="NpcFight_ShieldResistanceToTu" AddV="60"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="GongND_16" Type="Normal">
+		<DisplayName>GongND_16</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="2000"/>
+			<li Name="NpcFight_FabaoRepelResistanceAddV" AddP="400"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddV="100000000"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="GongND_17" Type="Normal">
+		<DisplayName>GongND_17</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="5000"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="10"/>
+			<li Name="NpcFight_FabaoTrailingLengthAddP" AddP="5"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="GongND_18" Type="Normal">
+		<DisplayName>GongND_18</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="MoveSpeed" AddP="1"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="100"/>
+			<li Name="NpcFight_FabaoFlySpeedAddP" AddP="50"/>
+			<li Name="NpcFight_FabaoTurnSpeedAddP" AddP="100"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="GongND_19" Type="Normal">
+		<DisplayName>GongND_19</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="ComfyTMin" AddV="-200"/>
+			<li Name="ComfyTMax" AddV="900"/>
+			<li Name="ToleranceTMin" AddV="-273"/>
+			<li Name="ToleranceTMax" AddV="999"/>
+			<li Name="RecoveryPower" AddP="20"/>
+			<li Name="MagicDamageRecoveryPowerAddV" AddV="50"/>
+			<li Name="MaxAge" AddV="5000"/>
+		</Properties>
+	</Modifier> 
+	
+</List></ModifierDefs>

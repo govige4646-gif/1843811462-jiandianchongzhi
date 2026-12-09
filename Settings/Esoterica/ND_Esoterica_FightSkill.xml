@@ -1,0 +1,81 @@
+﻿<Esotericas><List>
+	<Esoterica Name="FightSkillEsoterica_ND1">
+		<DisplayName>先天剑气</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>2</Difficulty>
+		<Desc>剑修的入门法术，将剑气凝聚指尖向目标发出。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>Jin</Element>
+		<Type>Skill</Type>
+		<Exp>1500</Exp>
+		<EffectDesc>[size=10][color=#D06508]习得秘术：先天剑气[/color][/size]</EffectDesc>
+		<Skills>
+			<li>XTJQ</li>
+		</Skills>
+	</Esoterica>
+	
+	<Esoterica Name="FightSkillEsoterica_ND2">
+		<DisplayName>庚金神雷</DisplayName>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>调动天地间的金系灵能，化为庚金神雷攻击目标。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Jin</Element>
+		<Type>Skill</Type>
+		<Exp>1500</Exp>
+		<EffectDesc>[size=10][color=#D06508]习得秘术：庚金神雷[/color][/size]</EffectDesc>
+		<Skills>
+			<li>GJSL</li>
+		</Skills>
+	</Esoterica>
+	
+	<Esoterica Name="FightSkillEsoterica_ND3">
+		<DisplayName>破灭神雷</DisplayName>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>发出一道迅捷无比的神雷毁灭目标。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Jin</Element>
+		<Type>Skill</Type>
+		<Exp>2000</Exp>
+		<EffectDesc>[size=10][color=#D06508]习得秘术：灭绝神光[/color][/size]</EffectDesc>
+		<Skills>
+			<li>PMSL</li>
+		</Skills>
+	</Esoterica>
+	 
+	<Esoterica Name="FightSkillEsoterica_ND4">
+		<DisplayName>太虚元磁气</DisplayName>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>引动太虚元磁，对所有敌对目标造成大量伤害。</Desc>
+		<GLevel>God</GLevel>
+		<Element>Jin</Element>
+		<Type>Skill</Type>
+		<Exp>2500</Exp>
+		<EffectDesc>[size=10][color=#D06508]习得秘术：玉清太虚神雷[/color][/size]</EffectDesc>
+		<Skills>
+			<li>TXYC</li>
+		</Skills>
+	</Esoterica>
+	
+	<Esoterica Name="FightSkillEsoterica_ND5">
+		<DisplayName>都天混沌神雷</DisplayName>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc>引动都天混沌神雷，对所有敌对目标造成大量伤害。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>Jin</Element>
+		<Type>Skill</Type>
+		<Exp>3000</Exp>
+		<EffectDesc>[size=10][color=#D06508]习得秘术：玉清太虚神雷[/color][/size]</EffectDesc>
+		<Skills>
+			<li>DTSL</li>
+		</Skills>
+	</Esoterica>
+</List></Esotericas>

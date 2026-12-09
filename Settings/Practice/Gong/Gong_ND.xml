@@ -1,0 +1,223 @@
+﻿<Gongs><List>
+	<Gong Name="Gong_ND">   <!--基础模板 -->
+		<DisplayName>先天庚辛涅丹冲虚剑典</DisplayName>
+		<Desc>玄门正宗剑修道法，昔日上清天尊取截天之意创立此法，练气期即可通过偷天换日之法凝聚虚丹，瞒天过海以铸就无上根基。</Desc>
+		<SelectDesc>此功法虽能铸就无上道基，然修行过程需要大量天材地宝与外丹辅助，且在突破至元婴期时有堪比真仙劫之雷罚加身，是否要选择修习此功法？</SelectDesc>
+		<FiveBaseNeed>9, 9, 9, 9, 9</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>Jin</ElementKind>
+		<Skill> <!--chumo jiangdao guanding ciqi kaiguang cuiti bihu-->
+			<li>chumo</li>
+			<li>cuiti</li>
+			<li>bihu</li>
+		</Skill>
+		<Stages>
+			<Stage Name="Stage1" Level="3">
+				<DisplayName>炼气期</DisplayName>
+				<Desc></Desc>
+				<Value>100000</Value>
+				<Necks>
+					<Neck Location="0.3" Kind="Chance">
+						<DisplayName>先天</DisplayName>
+						<Desc>以天材地宝为引，合以天地灵气炼后天之精元为先天庚辛金气,先天之气充盈经脉，逐渐化为先天之躯。</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<ItemCost>
+							<Item name="Item_StarEssence"/>
+						</ItemCost>
+                        <AddModifier>Gong_Thunder3</AddModifier>
+					</Neck>
+					<Neck Location="0.6" Kind="Chance">
+						<DisplayName>灵海</DisplayName>
+						<Desc>先天庚辛金气于气海穴汇聚成湖泊，渐渐扩大，初成道基。</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<ItemCost>
+							<Item name="Item_EarthEssence"/>
+						</ItemCost>
+                        <AddModifier>Gong_Thunder3</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Gold">
+						<DisplayName>虚丹</DisplayName>
+						<Desc>气海渐广而无边，否极泰来，气海坍缩，遮蔽天机后汇聚凝结为虚丹。</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<ItemCost>
+							<Item name="Item_Dan_IncreaseNeckCountdown1"/>
+						</ItemCost>
+                        <AddModifier>Gong_Gold</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage2" Level="6">
+				<DisplayName>结丹期</DisplayName>
+				<Desc></Desc>
+				<Value>300000</Value>
+				<Necks>
+					<Neck Location="0.3" Kind="Chance">
+						<DisplayName>凝真</DisplayName>
+						<Desc>凝假为真，虚丹渐渐退去虚幻之感。</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<ItemCost>
+							<Item name="Item_XianBone"/>
+						</ItemCost>
+                        <AddModifier>Gong_Gold</AddModifier>
+					</Neck>
+					<Neck Location="0.6" Kind="Chance">
+						<DisplayName>化实</DisplayName>
+						<Desc>突破此境界，虚丹已与真丹无异。</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<ItemCost>
+							<Item name="Item_ThunderAir"/>
+						</ItemCost>
+                        <AddModifier>Gong_Gold</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Gold">
+						<DisplayName>真丹</DisplayName>
+						<Desc>以虚丹为薪柴，金行神药为焰，自身为熔炉，涅槃重铸真丹。</Desc>
+						<ItemCost>
+							<Item name="Item_JinEssence"/>
+						</ItemCost>
+                        <AddModifier>Gong_Gold</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>	
+
+			<Stage Name="Stage3" Level="9">
+				<DisplayName>金丹期</DisplayName>
+				<Desc>金丹成，如意随心，但是此境界无法再遮蔽天机，天怒而降雷罚，其强度堪比真仙劫，但是渡过之后一片坦途，直至真仙境。</Desc>
+				<Value>1000000</Value>
+				<Necks>
+					<Neck Location="0.3" Kind="Explore">
+						<DisplayName>寻真劫</DisplayName>
+						<Desc>上应天意，无相天魔入体，只能在红尘中磨砺来窥破迷茫。</Desc>
+						<CostTime>5</CostTime>
+						<ExploreValue>1.2</ExploreValue>
+                        <AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+					<Neck Location="0.6" Kind="Work">
+						<DisplayName>定心劫</DisplayName>
+						<Desc>上应天意，心魔滋生，神通尽失化为凡人，明悟道心方可突破。</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+                        <AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Thunder">
+						<DisplayName>生死劫</DisplayName>
+						<Desc>雷劫加身，成则此后修道坦途一片，败则身死道消，一切皆空。</Desc>
+						<ThunderValue>650000</ThunderValue>
+						<NeckCountdown>3000</NeckCountdown>
+                        <AddModifier>Gong_Thunder2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage4" Level="10">
+				<DisplayName>元婴期</DisplayName>
+				<Desc>元婴时刻出窍悬于头顶，体悟天地</Desc>
+				<Value>5000000</Value>
+				<Necks>
+					<Neck Location="0.3" Kind="Chance">
+						<DisplayName>小成</DisplayName>
+						<Desc></Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<ItemCost>
+							<Item name="Item_ZaoHuaYuZi"/>
+						</ItemCost>
+                        <AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+					<Neck Location="0.6" Kind="Chance">
+						<DisplayName>大成</DisplayName>
+						<Desc></Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<ItemCost>
+							<Item name="Item_YanDaoGuo"/>
+						</ItemCost>
+                        <AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>圆满</DisplayName>
+						<Desc>元婴体悟天地，已经隐隐有蜕变之态。</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<ItemCost>
+							<Item name="Item_QieDaoGuo"/>
+						</ItemCost>
+                        <AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage5" Level="11">
+				<DisplayName>化神期</DisplayName>
+				<Desc>元婴体会天地之妙，成就元神</Desc>
+				<Value>7000000</Value>
+				<Necks>
+					<Neck Location="0.3" Kind="Chance">
+						<DisplayName>阴神</DisplayName>
+						<Desc>元婴初步体会天地之妙，以仙识为引，成就纯阴。</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<ItemCost>
+							<Item name="Item_XianDaoXieNian"/>
+						</ItemCost>
+                        <AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+					<Neck Location="0.6" Kind="Chance">
+						<DisplayName>阳神</DisplayName>
+						<Desc>元婴受天地纯阳之气洗礼，以仙识为引，成就纯阳。</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<ItemCost>
+							<Item name="Item_XianDaoShenNian"/>
+						</ItemCost>
+                        <AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>元神</DisplayName>
+						<Desc>阴阳归源，圆转如一，是为混元。</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<ItemCost>
+							<Item name="Item_BenYuan_None"/>
+						</ItemCost>
+                        <AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage7" Level="12">
+				<DisplayName>返虚期</DisplayName>
+				<Desc>炼神反虚，洞彻法则之妙。</Desc>
+				<Value>12000000</Value>
+				<Necks>
+					<Neck Location="0.3" Kind="Chance">
+						<DisplayName>洞虚</DisplayName>
+						<Desc></Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+                        <AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+					<Neck Location="0.6" Kind="Chance">
+						<DisplayName>返虚</DisplayName>
+						<Desc></Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+                        <AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="God">
+						<DisplayName>真仙</DisplayName>
+						<Desc>渡过劫难则退去凡躯，阳神飞升即可位列太乙，居群仙之上，亦或滞留人间且永无劫难，然终究有违天意，常有劫云悬于举头三丈之上。</Desc>
+						<ThunderValue>700000</ThunderValue>
+						<AddModifier>Gong_Thunder3</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+		</Stages>
+	</Gong>
+</List></Gongs>

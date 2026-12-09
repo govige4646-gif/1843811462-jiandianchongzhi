@@ -1,0 +1,548 @@
+ <SkillTree><List>	
+	<Node Name="GongND_a5" Gong="Gong_ND">
+		<Esoterica>GongND_1</Esoterica>
+		<DisplayName>先天金灵躯</DisplayName>
+		<Level>Qi</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>4,4,4,4,4</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="GongND_a6" Gong="Gong_ND">
+		<Level>Qi</Level>
+		<Index>5</Index>
+		<Line>0,1,0,1,0,0,0,0</Line>
+	</Node>
+	<Node Name="GongND_a7" Gong="Gong_ND">
+		<Level>Qi</Level>
+		<Index>6</Index>
+		<Line>0,1,0,1,0,0,0,0</Line>
+	</Node>
+	<Node Name="GongND_a8" Gong="Gong_ND">
+		<Level>Qi</Level>
+		<Index>7</Index>
+		<Line>0,1,0,1,0,0,0,0</Line>
+	</Node>
+	<Node Name="GongND_a9" Gong="Gong_ND">
+		<Level>Qi</Level>
+		<Index>8</Index>
+		<Line>0,1,0,1,0,0,0,0</Line>
+	</Node>
+	<Node Name="GongND_a10" Gong="Gong_ND">
+		<Level>Qi</Level>
+		<Index>9</Index>
+		<Line>0,0,1,1,1,0,2,0</Line>
+	</Node>
+		<!--000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000-->
+	<Node Name="GongND_b3" Gong="Gong_ND">
+		<Esoterica>GongND_2</Esoterica>
+		<DisplayName>天剑式：一</DisplayName>
+		<Level>Dan1</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>GongND_b5</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="GongND_b4" Gong="Gong_ND">
+		<Level>Dan1</Level>
+		<Index>3</Index>
+		<Line>0,1,0,2,0,0,0,0</Line>
+	</Node>
+	<Node Name="GongND_b5" Gong="Gong_ND">
+		<Esoterica>GongND_3</Esoterica>
+		<DisplayName>餐霞食气</DisplayName>
+		<Level>Dan1</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>GongND_a5</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="GongND_b6" Gong="Gong_ND">
+		<Level>Dan1</Level>
+		<Index>5</Index>
+		<Line>0,2,0,1,0,0,0,0</Line>
+	</Node>
+	<Node Name="GongND_b7" Gong="Gong_ND">
+		<Esoterica>GongND_4</Esoterica>
+		<DisplayName>地剑式：一</DisplayName>
+		<Level>Dan1</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>GongND_b5</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="GongND_b9" Gong="Gong_ND">
+		<Level>Dan1</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,0,1,2,0</Line>
+	</Node>
+	<Node Name="GongND_b10" Gong="Gong_ND">
+		<Esoterica>GongND_5</Esoterica>
+		<DisplayName>金灵不灭体</DisplayName>
+		<Level>Dan1</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,1,0,1,1</Line>
+		<PreUnit>
+			<li>GongND_a5</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+		<!--0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000-->
+	<Node Name="GongND_c1" Gong="Gong_ND">
+		<Esoterica>GongND_6</Esoterica>
+		<DisplayName>天遁剑法：急式</DisplayName>
+		<Level>Dan2</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+		<li>GongND_c3</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="GongND_c2" Gong="Gong_ND">
+		<Level>Dan2</Level>
+		<Index>1</Index>
+		<Line>0,1,0,2,0,0,0,0</Line>
+	</Node>
+	<Node Name="GongND_c3" Gong="Gong_ND">
+		<Esoterica>GongND_7</Esoterica>
+		<DisplayName>天剑式：二</DisplayName>
+		<Level>Dan2</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+		<li>GongND_b3</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="GongND_c5" Gong="Gong_ND">
+		<Esoterica>GongND_8</Esoterica>
+		<DisplayName>洞虚瞳</DisplayName>
+		<Level>Dan2</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+		<li>GongND_b5</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="GongND_c7" Gong="Gong_ND">
+		<Esoterica>GongND_9</Esoterica>
+		<DisplayName>地剑式：二</DisplayName>
+		<Level>Dan2</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+		<li>GongND_b7</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="GongND_c8" Gong="Gong_ND">
+		<Level>Dan2</Level>
+		<Index>7</Index>
+		<Line>0,2,0,1,0,0,0,0</Line>
+	</Node>
+	<Node Name="GongND_c9" Gong="Gong_ND">
+		<Esoterica>GongND_10</Esoterica>
+		<DisplayName>先天庚辛罡气</DisplayName>
+		<Level>Dan2</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+		<li>GongND_c7</li>
+		<li>GongND_b10</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="GongND_c10" Gong="Gong_ND">
+		<Level>Dan2</Level>
+		<Index>9</Index>
+		<Line>1,0,1,0,1,0,1,0</Line>
+	</Node>
+		<!--0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000-->
+	<Node Name="GongND_d1" Gong="Gong_ND">
+		<Esoterica>GongND_11</Esoterica>
+		<DisplayName>天遁剑法：绝式</DisplayName>
+		<Level>God</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<li>GongND_c1</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>	
+	<Node Name="GongND_d3" Gong="Gong_ND">
+		<Esoterica>GongND_12</Esoterica>
+		<DisplayName>天剑式：三</DisplayName>
+		<Level>God</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+		<li>GongND_c3</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="GongND_d5" Gong="Gong_ND">
+		<Esoterica>GongND_13</Esoterica>
+		<DisplayName>太乙神数</DisplayName>
+		<Level>God</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+		<li>GongND_c5</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="GongND_d7" Gong="Gong_ND">
+		<Esoterica>GongND_14</Esoterica>
+		<DisplayName>地剑式：三</DisplayName>
+		<Level>God</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+		<li>GongND_c7</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="GongND_d9" Gong="Gong_ND">
+		<Esoterica>GongND_15</Esoterica>
+		<DisplayName>天地玄罡</DisplayName>
+		<Level>God</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<li>GongND_c9</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="GongND_d10" Gong="Gong_ND">
+		<Level>God</Level>
+		<Index>9</Index>
+		<Line>1,0,1,0,1,0,2,0</Line>
+	</Node>
+		<!--0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000-->
+	<Node Name="GongND_e3" Gong="Gong_ND">
+		<Esoterica>GongND_16</Esoterica>
+		<DisplayName>仙道破灭剑</DisplayName>
+		<Level>God2</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<li>GongND_d3</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>10,10,10,10,10</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="GongND_e5" Gong="Gong_ND">
+		<Esoterica>GongND_17</Esoterica>
+		<DisplayName>仙道蕴灵剑</DisplayName>
+		<Level>God2</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<li>GongND_d5</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>10,10,10,10,10</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="GongND_e7" Gong="Gong_ND">
+		<Esoterica>GongND_18</Esoterica>
+		<DisplayName>仙道逍遥剑</DisplayName>
+		<Level>God2</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<li>GongND_d7</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>10,10,10,10,10</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="GongND_e10" Gong="Gong_ND">
+		<Esoterica>GongND_19</Esoterica>
+		<DisplayName>庚辛神体</DisplayName>
+		<Level>God2</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<li>GongND_b10</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>10,10,10,10,10</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<!--000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000-->
+	<Node Name="GongND_a11" Gong="Gong_ND">
+		<Esoterica>FightSkillEsoterica_ND1</Esoterica>
+		<DisplayName>先天剑气</DisplayName>
+		<Level>Qi</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+		<!--	<li>GongND_a5</li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>5,5,5,5,5</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="GongND_b11" Gong="Gong_ND">
+		<Esoterica>FightSkillEsoterica_ND2</Esoterica>
+		<DisplayName>庚金神雷</DisplayName>
+		<Level>Dan1</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>GongND_a11</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>7,7,7,7,7</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="GongND_c11" Gong="Gong_ND">
+		<Esoterica>FightSkillEsoterica_ND3</Esoterica>
+		<DisplayName>破灭神雷</DisplayName>
+		<Level>Dan2</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>GongND_b11</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>9,9,9,9,9</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="GongND_d11" Gong="Gong_ND">
+		<Esoterica>FightSkillEsoterica_ND4</Esoterica>
+		<DisplayName>太虚元磁气</DisplayName>
+		<Level>God</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>GongND_c11</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>10,10,10,10,10</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	<Node Name="GongND_e11" Gong="Gong_ND">
+		<Esoterica>FightSkillEsoterica_ND5</Esoterica>
+		<DisplayName>都天混沌神雷</DisplayName>
+		<Level>God2</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+			<li>GongND_d11</li>
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>10,10,10,10,10</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+</List></SkillTree> 
